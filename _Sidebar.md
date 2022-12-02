@@ -5,9 +5,10 @@ Critical Tracking Events
 
 2. Challenges
 
-Consumer Viability
-
-Farm to Processing
+* Consumer Viability
+* Farm to Processing
+* FSMA 204 Farm Processing
+* Drug Supply Security Act receipt 
 
 
 3. Global Food Traceability Center Resources
