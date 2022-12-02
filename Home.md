@@ -1,4 +1,4 @@
-# ## **Welcome to the AIMGlobal wiki!**
+# ## **Welcome to the #MakeItWright and AIMGlobal wiki!**
 
 ***
 [McDonald's Track My Maccas](https://www.youtube.com/watch?v=7iFQQGADjf4)
