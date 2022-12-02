@@ -1,4 +1,4 @@
-Welcome to the AIMGlobal wiki!
+# ## **Welcome to the AIMGlobal wiki!**
 
 Food traceability systems can help your company meet regulatory compliance, guarantee food safety, and enhance supply chain interoperability through a manageable, centralized solution.
 
