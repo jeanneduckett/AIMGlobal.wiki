@@ -19,12 +19,12 @@ Enhance Supply Chain Interoperability
 Food traceability systems provide companies with a user-friendly, centralized data source for all stakeholders involved in the food safety process. This interoperability among the supply chain enables suppliers and food companies to share and leverage digitized, real-time data in a central location instead of having product data exist in a silo. This enables better communication and visibility throughout the supply chain for critical tracking events, investigations, recordkeeping, and more.
 
 
-The components of a whole chain, interoperable seafood traceability system include:
+The components of a whole chain, interoperable traceability system include:
 
 Globally Unique Identifiers for seafood and containers (URLs, GS1 GTIN + Lot, GS1 GTIN + Serial Number, etc.)
 Standardized Data Carriers (Barcoded Labels, RFID, IoT Devices, etc.)
 Readers that work with Data Carriers and enable data collection and sharing (IOS and Android based devices)
-Uniform Key Data Elements and [Critical Tracking Events](https://github.com/IFTGFTC/GDST/wiki/CTEs) that describe traceability data (examples provided)
+Uniform Key Data Elements and Critical Tracking Events that describe traceability data (examples provided)
 Master Data to enable semantic interoperability (EPCIS Master Data, GDSN, FAO Code Lists, etc.)
 Standard File Formats to enable syntactic interoperability (EPCIS XML)
 Traceability data sharing technologies to connect business systems (EPCIS Query, EDI, Blockchain, FTP, Email, API, etc.)
