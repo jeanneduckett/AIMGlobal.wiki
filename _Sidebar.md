@@ -18,6 +18,7 @@ Critical Tracking Events
 [Journal of Food Science Supplement: Collaborating on Interoperable Full-Chain Food Traceability](https://onlinelibrary.wiley.com/toc/17503841/82/S1)
 
 3. Help Videos
+[Event Based Traceability](https://www.youtube.com/watch?v=pSLmF-98uTI)
 
 4. Tools
 
