@@ -5,7 +5,7 @@
 2. Challenges
 
 * Standards and technology can empower shorter supply chains to improve their versatility and resilience
-* App for farmers to meet FSMA 204 Farm CTE&KDE
+* [App for farmers to meet FSMA 204 Farm CTE&KDE](https://github.com/jeanneduckett/AIMGlobal/wiki/App-for-farmers-to-meet-FSMA-204-Farm-CTE&KDE)
 * FSMA 204 Salad Kit Processing to Retail Grocery
 * DSCA Single Purchase Order without Aggregation
 * Warehouse Aggregation from each to pallet
