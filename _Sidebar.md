@@ -24,27 +24,26 @@
 
 4. Tools
 
-[JSON EPCIS Formatter](https://mimasu.nl/)
-[Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
-[EPC Encoder/Decoder](https://www.gs1us.org/tools/epc-encoder-decoder)
-[GS1 Company Database](https://www.gs1us.org/tools/gs1-company-database-gepir)
-[Build a Sample UPC Barcode](https://www.gs1us.org/tools/build-a-sample-upc-barcode)
-[Barcode Generator](https://barcode.tec-it.com/en/)
-[UUID Generator](https://www.uuidgenerator.net/)
-[QR Code Generator](https://www.qr-code-generator.com/)
-[Visibility Workbench](http://www.vizworkbench.com/ui/home)
-[Free EPCIS](http://www.freepcis.com/ui/home)
-[Oliot Project Overview](http://gs1oliot.github.io/oliot/)
-[Oliot Project Github](https://github.com/gs1oliot/epcis)
-[Oliot Project Tutorial](http://14.63.168.75:8080/epcis/)
-[Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
-[FlureeDB Free Blockchain Database](https://quip.com/82TgAA8vXrQX)
-[Scandit: Barcode Scanning Software and Technology Solutions](https://www.scandit.com/)
+* [JSON EPCIS Formatter](https://mimasu.nl/)
+* [Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
+* [EPC Encoder/Decoder](https://www.gs1us.org/tools/epc-encoder-decoder)
+* [GS1 Company Database](https://www.gs1us.org/tools/gs1-company-database-gepir)
+* [Build a Sample UPC Barcode](https://www.gs1us.org/tools/build-a-sample-upc-barcode)
+* [Barcode Generator](https://barcode.tec-it.com/en/)
+* [UUID Generator](https://www.uuidgenerator.net/)
+* [QR Code Generator](https://www.qr-code-generator.com/)
+* [Visibility Workbench](http://www.vizworkbench.com/ui/home)
+* [Free EPCIS](http://www.freepcis.com/ui/home)
+* [Oliot Project Overview](http://gs1oliot.github.io/oliot/)
+* [Oliot Project Github](https://github.com/gs1oliot/epcis)
+* [Oliot Project Tutorial](http://14.63.168.75:8080/epcis/)
+* [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
+* [FlureeDB Free Blockchain Database](https://quip.com/82TgAA8vXrQX)
 
 5.  Documentation for Commercial Systems that Use EPCIS
 
 [IBM Food Trust](https://github.com/IBM/IFT-Developer-Zone/wiki)
-[Origin Trail](https://github.com/OriginTrail/ot-node)
+
 
 6.  Regs, Standards, Guidance
 
