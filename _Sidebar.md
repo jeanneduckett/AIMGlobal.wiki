@@ -5,9 +5,9 @@ Critical Tracking Events
 
 2. Challenges
 
-* Consumer Viability
-* Farm to Processing
-* FSMA 204 Farm Processing
+* Simple app for farmers to meet FSMA 204 Farm CTE&KDE
+* FSMA 204 Salad Kit Processing to Retail Grocery
+* How standards and technology can empower shorter supply chains to improve their versatility and resilience
 * Drug Supply Security Act receipt 
 
 
