@@ -1,0 +1,23 @@
+Harvesting KDEs (Raw agricultural commodities (RACs) not obtained from a fishing vessel)
+• Location description for the immediate subsequent recipient (other than a transporter) of the food
+• Commodity and, if applicable, variety of the food
+• Quantity and unit of measure of the food
+• Location description for the farm where the food was harvested
+• For produce:
+- Name of the field or other growing area from which the food was harvested (must correspond to
+the name used by the grower), or
+- Other information identifying the harvest location at least as precisely as field or growing area
+name
+• For aquacultured food:
+- Name of the container (e.g., pond, pool, tank, cage) from which the food was harvested (must
+correspond to the container name used by the aquaculture farmer), or
+- Other information identifying the harvest location at least as precisely as the container name
+• Date of harvesting
+• Reference document type and reference document number
+
+Provide to the Initial Packer
+• Business name
+• Phone number
+• Harvesting KDEs (except the reference
+document type and reference document
+number)
