@@ -1,4 +1,4 @@
-# # The following are the basic Critical Tracking Events for Seafood Traceability:
+# # The following are the basic Critical Tracking Events for Traceability:
 # # Format for CTEs:
 
 ***
