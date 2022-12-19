@@ -30,6 +30,7 @@ Enhance Supply Chain Interoperability
 Food traceability systems provide companies with a user-friendly, centralized data source for all stakeholders involved in the food safety process. This interoperability among the supply chain enables suppliers and food companies to share and leverage digitized, real-time data in a central location instead of having product data exist in a silo. This enables better communication and visibility throughout the supply chain for critical tracking events, investigations, recordkeeping, and more.
 
 [Drug Supply Chain Security Act ](https://www.fda.gov/drugs/drug-supply-chain-integrity/drug-supply-chain-security-act-dscsa)
+
 Outlines steps to achieve interoperable, electronic tracing of products at the package level to identify and trace certain prescription drugs as they are distributed in the United States. This will enhance FDA’s ability to help protect consumers from exposure to drugs that may be counterfeit, stolen, contaminated, or otherwise harmful. These requirements will also improve detection and removal of potentially dangerous drugs from the drug supply chain to protect U.S. consumers.
 
 The components of a whole chain, interoperable traceability system include:
