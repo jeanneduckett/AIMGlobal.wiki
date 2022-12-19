@@ -1,7 +1,7 @@
 1. CTEs and KDEs
 
 * Key Data Element Cross Reference
-* [Critical Tracking Events](ObjectEvent - ADD - commissioning - QR URL or GRAI for container)
+* [Critical Tracking Events] (https://github.com/jeanneduckett/AIMGlobal/wiki/CTEs)
 2. Challenges
 
 * Standards and technology can empower shorter supply chains to improve their versatility and resilience
