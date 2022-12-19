@@ -9,6 +9,8 @@
 
 [Faces of DSCSA](https://www.youtube.com/watch?v=8YolxtBoPSI)
 
+[How a Customer Care Meeting Led to DSCSA Compliance](https://www.youtube.com/watch?v=nTdMP9yjZNI)
+
 ***
 
 Supply chains are the backbone of commerce, critical to delivering the right products to the right place at the right time. Globalized supply chain models are focused on cost savings, efficiency, and speed, but the Covid-19 pandemic and recent natural disasters have shown the fragility of this existing paradigm. In times of crisis, supply chains are challenged by rapidly changing demands with little room for flexibility, which has translated to ongoing bottlenecks and delays. 
