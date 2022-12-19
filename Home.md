@@ -7,6 +7,8 @@
 
 [A Dutch chocolate company’s fight to end illegal child labor](https://www.pbs.org/newshour/show/a-dutch-chocolate-companys-fight-to-end-illegal-child-labor)
 
+[Faces of DSCSA](https://www.youtube.com/watch?v=8YolxtBoPSI)
+
 ***
 
 Supply chains are the backbone of commerce, critical to delivering the right products to the right place at the right time. Globalized supply chain models are focused on cost savings, efficiency, and speed, but the Covid-19 pandemic and recent natural disasters have shown the fragility of this existing paradigm. In times of crisis, supply chains are challenged by rapidly changing demands with little room for flexibility, which has translated to ongoing bottlenecks and delays. 
