@@ -15,6 +15,8 @@ In addition, companies increasingly prioritize traceability in their operations 
 
 So, what can a food traceability system do for business? Food traceability systems are one way to ensure that companies meets regulatory compliance, guarantees food safety, and enhances its supply chain interoperability through a manageable, centralized solution.
 
+The introduction of the Drug Supply Chain Security Act (DSCSA) in 2013 has made pharma tracking a key objective for suppliers, distributors, logistics and retail outlets/hospitals.  Explore these key concepts which will drive the supply chains of this century. 
+
 Meet Regulatory Compliance
 
 Tech-enabled traceability is one of the four core elements of the FDA’s, which takes a more proactive approach to food safety. With a food traceability system, you can be assured that your product meets market and regulatory requirements – and have the FDA documentation required to prove it. As the food industry continues to see stricter regulation for food product quality and transparency evolve, companies need to be prepared with the tools to provide correct documentation and ensure proper record keeping for the traceability of certain foods. 
@@ -27,6 +29,8 @@ Enhance Supply Chain Interoperability
 
 Food traceability systems provide companies with a user-friendly, centralized data source for all stakeholders involved in the food safety process. This interoperability among the supply chain enables suppliers and food companies to share and leverage digitized, real-time data in a central location instead of having product data exist in a silo. This enables better communication and visibility throughout the supply chain for critical tracking events, investigations, recordkeeping, and more.
 
+[Drug Supply Chain Security Act ](https://www.fda.gov/drugs/drug-supply-chain-integrity/drug-supply-chain-security-act-dscsa)
+Outlines steps to achieve interoperable, electronic tracing of products at the package level to identify and trace certain prescription drugs as they are distributed in the United States. This will enhance FDA’s ability to help protect consumers from exposure to drugs that may be counterfeit, stolen, contaminated, or otherwise harmful. These requirements will also improve detection and removal of potentially dangerous drugs from the drug supply chain to protect U.S. consumers.
 
 The components of a whole chain, interoperable traceability system include:
 
