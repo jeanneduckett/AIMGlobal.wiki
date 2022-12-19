@@ -7,8 +7,8 @@
 * Standards and technology can empower shorter supply chains to improve their versatility and resilience
 * App for farmers to meet FSMA 204 Farm CTE&KDE
 * FSMA 204 Salad Kit Processing to Retail Grocery
-* Drug Supply Security Act 3rd Party Logistics 
 * DSCA Single Purchase Order without Aggregation
+* Warehouse Aggregation from each to pallet
 
 
 3. Global Food Traceability Center Resources
