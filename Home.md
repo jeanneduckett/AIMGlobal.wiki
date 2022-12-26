@@ -17,7 +17,7 @@ Supply chains are the backbone of commerce, critical to delivering the right pro
 
 In addition, companies increasingly prioritize traceability in their operations because of the growing demand for product transparency and evolving regulatory requirements. Food traceability isn’t just about knowing where your product is; it also entails knowing your supply chain and encouraging interoperability across a company systems.
 
-So, what can a food traceability system do for business? Food traceability systems are one way to ensure that companies meets regulatory compliance, guarantees food safety, and enhances its supply chain interoperability through standards.  Different solutions are needed to meet the specific needs of vertical markets 
+So, what can a food traceability system do for business? Traceability systems are one way to ensure that companies meets regulatory compliance, guarantees food safety, and enhances its supply chain interoperability through standards.  Different solutions are needed to meet the specific needs of vertical markets 
 
 The introduction of the Drug Supply Chain Security Act (DSCSA) in 2013 has made pharma tracking a key objective for suppliers, distributors, logistics and retail outlets/hospitals.  Explore these key concepts which will drive the supply chains of this century. 
 
