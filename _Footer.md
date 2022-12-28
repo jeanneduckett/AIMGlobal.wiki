@@ -1,2 +1,1 @@
-![](https://label.averydennison.com/content/dam/averydennison/lpm-responsive/na/images/top%20level%20nav/avery-dennison-logo-red-rgb.png)
-
+![](https://www.dropbox.com/s/ej5iw3d7fz2sxtp/AIDCLogo01.png?dl=0)
