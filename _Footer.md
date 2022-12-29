@@ -17,3 +17,27 @@
 <img src="https://aidc100.org/wp-content/uploads/2018/06/newlogo-1.png"
      width="75" 
      height="40" />
+&nbsp;
+<img src="https://www.gs1us.org/content/experience-fragments/gs1us/us/en/site/header/master/_jcr_content/root/header/logo.coreimg.png/1663080305854/logo.png"
+     width="75" 
+     height="40" />
+&nbsp;
+<img src="https://www.honeywell.com/content/dam/honeywellbt/en/images/logos/HON%20logo_200x37%202.png"
+     width="75" 
+     height="40" />
+&nbsp;
+<img src="https://www.mhi.org/images/learning/mhefi/logo.png"
+     width="75" 
+     height="40" />
+&nbsp;
+<img src="https://www.mhi.org/images/logo.png"
+     width="75" 
+     height="40" />
+&nbsp;
+<img src="https://cdn.ymaws.com/werc.site-ym.com/graphics/logo.png"
+     width="75" 
+     height="40" />
+&nbsp;
+
+
+
