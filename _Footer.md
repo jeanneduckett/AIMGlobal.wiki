@@ -19,11 +19,12 @@
      height="40" />
 &nbsp;
 <img src="https://www.gs1us.org/content/experience-fragments/gs1us/us/en/site/header/master/_jcr_content/root/header/logo.coreimg.png/1663080305854/logo.png"
- />
+     width="75" 
+     height="80" />
 &nbsp;
 <img src="https://www.honeywell.com/content/dam/honeywellbt/en/images/logos/HON%20logo_200x37%202.png"
-     width="75" 
-     height="75" />
+     width="100" 
+     height="50" />
 &nbsp;
 <img src="https://www.mhi.org/images/learning/mhefi/logo.png"
      width="75" 
