@@ -1,6 +1,6 @@
 <img src="https://seeklogo.com/images/W/wright-state-university-logo-597D61F3A9-seeklogo.com.png" 
      width="300" 
-     height="200" />
+     height="300" />
 <img src="https://logos-download.com/wp-content/uploads/2016/12/Avery_Dennison_logo_logotype-700x226.png" 
      width="300" 
      height="100" />
