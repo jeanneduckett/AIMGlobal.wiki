@@ -15,9 +15,9 @@
 ***
 
 <img src="https://aidc100.org/wp-content/uploads/2018/06/newlogo-1.png"
-     width="100" 
+     width="90" 
      height="40" />
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;
 <img src="https://www.gs1us.org/content/experience-fragments/gs1us/us/en/site/header/master/_jcr_content/root/header/logo.coreimg.png/1663080305854/logo.png"
      width="80" 
      height="65" />
