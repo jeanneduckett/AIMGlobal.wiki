@@ -15,4 +15,6 @@
 
 ***
 
-<img src="https://previews.dropbox.com/p/thumb/ABxJnA5u5scScqQptohCNrcZ0KLXOB3A379BoVGeS8zDOmBfDT7sw-HQ6Wgbx5UQo8yo8iLP5ZUQqTr1ADjhLBNXafCp61Zlt2q7B5aQkNl2eRyLRzrlWjnu4aZHEvboRCYl2i8xZEcv1-HzAuJ2R8aO2R8lVC2dLBPlaSlpv2walN7Rj2cTdwyZC5SqWguvsJ-DP3f9PXnE-4KFsI9kroduvuAxMtwhmlncUP19YWxxR20DKPy6YU5-1t096-1rp0Y7N5tIMeyqA2hu2M94MQ9aKIKqUIqHe9otpbcaSnqAl_u4ucXbAKvoPpblpqJMAKqfbEBuZTs2RdI1N1nkJsGBmW0HseLAB7If_NC-59PXk0KOIY_NwtQx8AImIPcAkfc/p.png" />
+<img src="https://aidc100.org/wp-content/uploads/2018/06/newlogo-1.png"
+     width="50" 
+     height="50" />
