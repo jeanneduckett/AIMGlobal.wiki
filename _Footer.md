@@ -1,6 +1,7 @@
 
 ***
 # Sponsors
+<p style="margin-left: 2.5em;padding: 0 7em 2em 0;border-width: 2px; border-color: black; border-style:solid;">Example of a paragraph with margin and padding.</p>
 <img src="https://seeklogo.com/images/W/wright-state-university-logo-597D61F3A9-seeklogo.com.png" 
      width="300" 
      height="150" />
