@@ -27,12 +27,12 @@
      height="40" />
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://www.mhi.org/images/learning/mhefi/logo.png"
-     width="145" 
-     height="40" />
+     width="220" 
+     height="70" />
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://www.mhi.org/images/logo.png"
-     width="145" 
-     height="40" />
+     width="220" 
+     height="70" />
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.ymaws.com/werc.site-ym.com/graphics/logo.png"
      width="75" 
