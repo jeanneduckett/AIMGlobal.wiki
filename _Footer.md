@@ -2,8 +2,8 @@
 ***
 # Thank You to Our Sponsors
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://www.aim-na.org/uploads/5/9/7/2/59729915/aim-na-logo.png" 
-/>
+<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AIM-Chapters-OnLight_AIM-North%20America%20600x600.png" 
+     width="150"/>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://logos-download.com/wp-content/uploads/2016/12/Avery_Dennison_logo_logotype-700x226.png" 
      width="250" />
@@ -24,17 +24,17 @@
 <img src="https://www.mhi.org/images/learning/mhefi/logo.png"
      width="175" />
 &nbsp;
-<img src="https://www.mhi.org/images/logo.png"
+<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/MHI-noTag.jpg"
      width="225" />
 &nbsp;
-<img src="https://cdn.ymaws.com/werc.site-ym.com/graphics/logo.png"
-     width="100" />
+<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/WERC-logo_CMYK_one_line_tagline.jpg"
+     width="150" />
 
 ***
 
 <img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AwareLogo01.png" width="150" />
 &nbsp;
-<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/csm_bartender-by-seagull-scientific-vector-logo_46ff4ba07d.png"
+<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/BarTender-Seagull-logo-500x265-e1568837185140%20(1).png"
      width="150" />
 &nbsp;
 <img src="https://raw.githubusercontent.com/jeanneduckett/AIMGlobal/020201aec4a6cf817768f77c390de118330c1abb/images/MojixLogo01.pnc.svg"
