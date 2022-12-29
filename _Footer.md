@@ -22,10 +22,10 @@
      width="125" />
 &nbsp;
 <img src="https://www.mhi.org/images/learning/mhefi/logo.png"
-     width="200" />
+     width="175" />
 &nbsp;
 <img src="https://www.mhi.org/images/logo.png"
-     width="200" />
+     width="175" />
 &nbsp;
 <img src="https://cdn.ymaws.com/werc.site-ym.com/graphics/logo.png"
      width="100" />
