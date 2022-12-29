@@ -1,6 +1,6 @@
 
 ***
-# Thank You to our Sponsors
+# Thank You to Our Sponsors
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://www.aim-na.org/uploads/5/9/7/2/59729915/aim-na-logo.png" 
 />
