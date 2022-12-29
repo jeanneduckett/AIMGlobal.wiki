@@ -15,5 +15,5 @@
 ***
 
 <img src="https://aidc100.org/wp-content/uploads/2018/06/newlogo-1.png"
-     width="100" 
-     height="75" />
+     width="75" 
+     height="40" />
