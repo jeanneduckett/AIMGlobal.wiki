@@ -32,7 +32,7 @@
 
 ***
 
-<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AwareLogo01.png" width="150" />
+<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AwareLogo01.png" width="200" />
 &nbsp;
 <img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/BarTender-Seagull-logo-500x265-e1568837185140%20(1).png"
      width="150" />
