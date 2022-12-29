@@ -31,8 +31,8 @@
      height="70" />
 &nbsp;
 <img src="https://www.mhi.org/images/logo.png"
-     width="220" 
-     height="70" />
+     width="150" 
+     height="50" />
 &nbsp;
 <img src="https://cdn.ymaws.com/werc.site-ym.com/graphics/logo.png"
      width="75" 
