@@ -25,10 +25,10 @@
      width="175" />
 &nbsp;
 <img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/MHI-noTag.jpg"
-     width="225" />
+     width="125" />
 &nbsp;
 <img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/WERC-logo_CMYK_one_line_tagline.jpg"
-     width="150" />
+     width="100" />
 
 ***
 
