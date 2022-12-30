@@ -42,7 +42,7 @@
      width="150" />
 &nbsp;
 <img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/NovixxLogo01.png"
-     width="125" />
+     width="135" />
 &nbsp;
 <img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/tsc-printronix-auto-id_logo.png"
      width="125" />
