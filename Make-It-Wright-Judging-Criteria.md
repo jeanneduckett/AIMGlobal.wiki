@@ -1,14 +1,16 @@
-Impact: 
-* Will this Solution have a far reach and market potential? 
-* Will this Solution have a demonstrable sustainability benefit (in the form of a metric) compared to a business-as-usual scenario?  
+Impact:  10 Points
+* Does the Solution meet the hackathon goals? 
+* Will this Solution have a demonstrable sustainability benefit (ideally with a metric)?  
 
-Implementation: 
-* How seamlessly and efficiently could this concept/solution be implemented and utilized by stakeholders within the industry supply chain? 
-* Technical Execution: 
+Implementation: 20 Points
+* How seamlessly and efficiently could this concept/solution be utilized by stakeholders within the industry supply chain? 
+
+Technical Execution: 40 Points 
 * How has the team effectively utilized the available technologies?   
 * * How easy is the application to use? 
 * * How advanced is the prototype presented? 
-Solution highlights the use of Standards 
+
+Solution highlights the use of Standards:  30 Points
 * * Has the team integrated and explained the usage of Standards in their solution?
 
 ***
@@ -25,10 +27,5 @@ Deliverables
 * 3 Minute Video demoing app and discussing
 
 ***
-Scoring:
-* 50 Points - Presentation Deck / Concept Development 
-* 40 Points - Prototype  
-* 10 Points - 3 Minute Video demoing app and discussing  
-
 
 
