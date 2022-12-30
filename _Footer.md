@@ -42,8 +42,8 @@
      width="150" />
 &nbsp;
 <img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/NovixxLogo01.png"
-     width="150" />
+     width="125" />
 &nbsp;
 <img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/tsc-printronix-auto-id_logo.png"
-     width="150" />
+     width="125" />
 &nbsp;
