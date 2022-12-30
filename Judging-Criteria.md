@@ -7,5 +7,5 @@
 * How has the team effectively utilized the available technologies?   
 * * How easy is the application to use? 
 * * How advanced is the prototype presented? 
-* Solution highlights the use of GS1 Standards 
+* Solution highlights the use of Standards 
 * * Has the team integrated and explained the usage of GS1 Standards in their solution?
