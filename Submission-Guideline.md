@@ -1,4 +1,4 @@
-Idea Submission Guidelines for Hackers 
+Idea Submission Guidelines for Hackers - Due by Noon on Saturday Feb 4, 2023
 
 Please follow these guidelines while making your idea submission: 
 
@@ -9,7 +9,7 @@ Your idea submission must include the following:
 * Approach: How will you solve it? Problem by technology (your solution)? 
 * Overview with a diagram: Share your solutions/prototype mock image & business model with a diagram 
 
-Project Submission Guidelines for Hackers 
+Project Submission Guidelines for Hackers   - Due by 1:00pm EST Sunday Feb 5, 2023
 
 Please follow these guidelines while making your final project submission: 
 
