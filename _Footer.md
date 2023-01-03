@@ -31,7 +31,7 @@
      width="100" />
 
 ***
-<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AIS-CO%20.jpg" width="50" />
+<img [src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AIS-CO%20.jpg" width="50" https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AIS%20Logo.jpg/>
 &nbsp;
 <img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/AwareLogo01.png" width="200" />
 &nbsp;
