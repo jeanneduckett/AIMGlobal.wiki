@@ -1,4 +1,4 @@
-Idea Submission Guidelines for Hackers - Due by Noon on Saturday Feb 4, 2023
+Idea Submission Guidelines for Hackers - Due by Noon on Friday Feb 5, 2023
 
 Please follow these guidelines while making your idea submission: 
 
