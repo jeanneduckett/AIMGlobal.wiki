@@ -1,4 +1,5 @@
-In this challenge the farmer harvesting and cool the produce before sending to the Packer. The farmer challenge solution will create 3 events.  Each solution should have an rfid tag or label that is created at one step and capture at another.
+In this challenge the farmer harvesting and cool the produce before sending to the Packer. The farmer challenge solution will create 3 events.  Each solution should have an rfid tag or label that is created at one step and capture at another.  Sensor data should be automatically captured during one of the event.
+
 1) Harvest (or commission the produce)
 2) Chill produce
 3) Ship the produce 
