@@ -25,7 +25,8 @@
 
 4. Tools
 
-* [JSON EPCIS Formatter](https://mimasu.nl/)
+* [Visibility Workbench](http://www.vizworkbench.com/ui/home)
+* [Free EPCIS](http://www.freepcis.com/ui/home)
 * [Check Digit Calculator](https://www.gs1.org/services/check-digit-calculator)
 * [EPC Encoder/Decoder](https://www.gs1us.org/tools/epc-encoder-decoder)
 * [GS1 Company Database](https://www.gs1us.org/tools/gs1-company-database-gepir)
@@ -33,8 +34,6 @@
 * [Barcode Generator](https://barcode.tec-it.com/en/)
 * [UUID Generator](https://www.uuidgenerator.net/)
 * [QR Code Generator](https://www.qr-code-generator.com/)
-* [Visibility Workbench](http://www.vizworkbench.com/ui/home)
-* [Free EPCIS](http://www.freepcis.com/ui/home)
 * [Oliot Project Overview](http://gs1oliot.github.io/oliot/)
 * [Oliot Project Github](https://github.com/gs1oliot/epcis)
 * [Oliot Project Tutorial](http://14.63.168.75:8080/epcis/)
