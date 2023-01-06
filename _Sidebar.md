@@ -1,5 +1,6 @@
 1. CTEs and KDEs
 
+* [Food Traceability Rule: Critical Tracking Events (CTEs) and Key Data Elements (KDEs)](https://www.fda.gov/media/163132/download)
 * Key Data Element Cross Reference
 * [Critical Tracking Events](https://github.com/jeanneduckett/AIMGlobal/wiki/CTEs)
 2. Challenges
