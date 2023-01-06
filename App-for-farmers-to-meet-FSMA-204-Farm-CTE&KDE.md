@@ -1,5 +1,7 @@
-In this case the farmer harvesting the food will send the food to the Packer who will cool
-
+In this challenge the farmer harvesting and cool the produce before sending to the Packer. The farmer challenge solution will create 3 events
+1) Harvest (or commission the produce)
+2) Chill produce
+3) Ship the produce 
 
 **Harvesting KDEs** (Raw agricultural commodities (RACs) not obtained from a fishing vessel)
 * Location description for the immediate subsequent recipient (other than a transporter) of the food
