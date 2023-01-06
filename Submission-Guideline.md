@@ -19,7 +19,7 @@ Please follow these guidelines while making your final project submission:
 * All projects must contain the following in their submission 
 * Link to the code on Github
 * A presentation (in the form of a YouTube video) of your project
-* Required: YouTube – no longer than 3 minutes
+* Recommended: YouTube – no longer than 3 minutes
 * PPT that is covered in video (no more than 12 slides covering the following)
 * * Project Challenge
 * * Team Members
