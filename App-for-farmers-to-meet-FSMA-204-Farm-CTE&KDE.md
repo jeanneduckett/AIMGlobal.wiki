@@ -23,4 +23,4 @@ Provide to the Initial Packer
 [FSAM-TraceRule-SupplyChainExample-Produce-11072022.pdf](https://github.com/jeanneduckett/AIMGlobal/files/10356616/FSAM-TraceRule-SupplyChainExample-Produce-11072022.pdf)
 
 <img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Supply%20Chain.png"
-     width="500" />
+     width="750" />
