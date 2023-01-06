@@ -16,8 +16,11 @@ correspond to the container name used by the aquaculture farmer), or
 • Reference document type and reference document number
 
 Provide to the Initial Packer
-• Business name
-• Phone number
-• Harvesting KDEs (except the reference document type and reference document number)
+* Business name
+* Phone number
+* Harvesting KDEs (except the reference document type and reference document number)
 
 [FSAM-TraceRule-SupplyChainExample-Produce-11072022.pdf](https://github.com/jeanneduckett/AIMGlobal/files/10356616/FSAM-TraceRule-SupplyChainExample-Produce-11072022.pdf)
+
+<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Supply%20Chain.png"
+     width="500" />
