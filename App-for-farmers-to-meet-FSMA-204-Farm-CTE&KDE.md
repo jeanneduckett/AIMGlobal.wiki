@@ -21,3 +21,4 @@ Provide to the Initial Packer
 • Harvesting KDEs (except the reference
 document type and reference document
 number)
+[FSAM-TraceRule-SupplyChainExample-Produce-11072022.pdf](https://github.com/jeanneduckett/AIMGlobal/files/10356616/FSAM-TraceRule-SupplyChainExample-Produce-11072022.pdf)
