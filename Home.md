@@ -29,7 +29,12 @@ This law outlines steps to achieve interoperability, electronic tracing of produ
  Tech-enabled traceability is one of the four core elements of the [FDA’s New Era of Smarter Food Safety,](https://www.fda.gov/food/new-era-smarter-food-safety) which takes a more proactive approach to food safety. With a food traceability system, you can be assured that your product meets market and regulatory requirements – and have the FDA documentation required to prove it. As the food industry continues to see stricter regulation for food product quality and transparency evolve, companies need to be prepared with the tools to provide correct documentation and ensure proper record keeping for the traceability of certain foods.
 
 The components of a whole chain, interoperable traceability system include:
-Globally Unique Identifiers for items, cases and containers (URLs, GS1 GTIN + Lot, GS1 GTIN + Serial Number, etc.) Standardized Data Carriers (Barcoded Labels, RFID, IoT Devices, etc.) Readers that work with Data Carriers and enable data collection and sharing (IOS and Android based devices) Uniform Key Data Elements and Critical Tracking Events that describe traceability data (examples provided) Master Data to enable semantic interoperability (EPCIS Master Data, GDSN, FAO Code Lists, etc.) Standard File Formats to enable syntactic interoperability (EPCIS XML) Traceability data sharing technologies to connect business systems (EPCIS Query, EDI, Blockchain, FTP, Email, API, et
+* Globally Unique Identifiers for items, cases and containers (URLs, GS1 GTIN + Lot, GS1 GTIN + Serial Number, etc.) 
+* Standardized Data Carriers (Barcoded Labels, RFID, IoT Devices, etc.) 
+* Readers that work with Data Carriers and enable data collection and sharing (IOS and Android based devices) Uniform Key Data Elements and Critical Tracking Events that describe traceability data (examples provided) 
+* Master Data to enable semantic interoperability (EPCIS Master Data, GDSN, FAO Code Lists, etc.) 
+* Standard File Formats to enable syntactic interoperability (EPCIS XML) 
+* Traceability data sharing technologies to connect business systems (EPCIS Query, EDI, Blockchain, FTP) etc
 
 Resources:
 [GS1 Traceability](https://www.gs1.org/traceability-retail)
