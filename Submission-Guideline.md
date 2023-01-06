@@ -1,4 +1,5 @@
 Idea Submission Guidelines for Hackers - Due by Noon on Friday Feb 3, 2023
+
 All other teams will be assigned a challenge during the opening session on Saturday Feb 4, 2023
 
 Please follow these guidelines while making your idea submission: 
