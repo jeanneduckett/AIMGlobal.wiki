@@ -3,9 +3,8 @@
 * [Food Traceability Rule: Critical Tracking Events (CTEs) and Key Data Elements (KDEs)](https://www.fda.gov/media/163132/download)
 * Key Data Element Cross Reference
 * [Critical Tracking Events](https://github.com/jeanneduckett/AIMGlobal/wiki/CTEs)
-2. Challenges
+2. Challenges - Utilize Standards and technology can empower shorter supply chains to improve their versatility and resilience.  Read the back story and look at tips to make your project standout
 
-* Standards and technology can empower shorter supply chains to improve their versatility and resilience
 * [App for farmers to meet FSMA 204 Farm CTE&KDE](https://github.com/jeanneduckett/AIMGlobal/wiki/App-for-farmers-to-meet-FSMA-204-Farm-CTE&KDE)
 * FSMA 204 Salad Kit Processing to Retail Grocery
 * DSCA Single Purchase Order without Aggregation
