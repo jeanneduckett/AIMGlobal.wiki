@@ -881,13 +881,55 @@ from the field 2) Shipping Label for the co-op.<span style='mso-spacerun:yes'> 
  <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
  <o:lock v:ext="edit" aspectratio="t"/>
 
-***
 
-***
-![image](https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.png?raw=true)
+![image](https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.pnge)
 
+![](https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.png?raw=true)
 
-<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.png?raw=true" 
-     width="150"/>
+WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_2" o:spid="_x0000_i1026" type="#_x0000_t75" alt="Text, letter&#10;&#10;Description automatically generated"
+ style='width:467.4pt;height:229.8pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20RFID.png"
+  o:title="Text, letter&#10;&#10;Description automatically generated"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=623 height=306
+src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20RFID.png"
+alt="Text, letter&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_2"><![endif]></span><o:p></o:p></p>
+
+<br clear=all style='mso-special-character:line-break;page-break-before:always'>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_3" o:spid="_x0000_i1025" type="#_x0000_t75" alt="Text&#10;&#10;Description automatically generated"
+ style='width:467.4pt;height:232.2pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.png"
+  o:title="Text&#10;&#10;Description automatically generated"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=623 height=310
+src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.png"
+alt="Text&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_3"><![endif]></span><o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_3" o:spid="_x0000_i1025" type="#_x0000_t75" alt="Text&#10;&#10;Description automatically generated"
+ style='width:467.4pt;height:232.2pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/SSCC%20Label.png"
+  o:title="Text&#10;&#10;Description automatically generated"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=623 height=310
+src="[https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.png"](https://github.com/jeanneduckett/AIMGlobal/blob/main/images/SSCC%20Label.png)
+alt="Text&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_3"><![endif]></span><o:p></o:p></p>
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><b style='mso-bidi-font-weight:normal'><o:p>&nbsp;</o:p></b></p>
+
+<!--EndFragment-->
+</body>
+
+</html>
