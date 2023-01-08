@@ -913,6 +913,8 @@ alt="Text, letter&#10;&#10;Description automatically generated" v:shapes="Pictur
 src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.png"
 alt="Text&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_3"><![endif]></span><o:p></o:p></p>
 
+<br clear=all style='mso-special-character:line-break;page-break-before:always'>
+
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
@@ -921,11 +923,9 @@ alt="Text&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_
  <v:imagedata src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/SSCC%20Label.png"
   o:title="Text&#10;&#10;Description automatically generated"/>
 </v:shape><![endif]--><![if !vml]><img border=0 width=623 height=310
-src="[https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.png"](https://github.com/jeanneduckett/AIMGlobal/blob/main/images/SSCC%20Label.png)
+src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/SSCC%20Label.png"
 alt="Text&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_3"><![endif]></span><o:p></o:p></p>
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><b style='mso-bidi-font-weight:normal'><o:p>&nbsp;</o:p></b></p>
 
