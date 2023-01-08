@@ -29,3 +29,11 @@ the traceability lot code source reference
 
 For RACs (other than a food obtained from a fishing vessel) that were not initially packed prior to your transformation of
 the food, you must maintain records containing the information specified in § 1.1330(a) or (c).
+
+***
+
+Traceability lot code (TLC) means a descriptor, often alphanumeric, used to uniquely identify a traceability lot within the records of the firm that assigned the traceability lot code.  
+
+You must assign a traceability lot code to a food on the Food Traceability List (FTL) when you do any of the following: initially pack a raw agricultural commodity (RAC) other than a food obtained from a fishing vessel; perform the first land-based receiving of a food obtained from a fishing vessel; or transform a food. If you receive an FTL food from an entity that is exempt from the final rule, you must assign a TLC if one has not already been assigned (unless you are a retail food establishment or restaurant). Otherwise, you must not establish a new TLC when you conduct other activities (e.g., shipping) for a food on the Food Traceability List. 
+
+Once a food has been assigned a TLC, the records required at each Critical Tracking Event (CTE) must include that TLC. All of the Key Data Elements (KDEs), including the TLC, must be linked to the relevant traceability lot.
