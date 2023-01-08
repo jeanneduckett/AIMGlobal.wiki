@@ -1,5 +1,5 @@
 <html xmlns:v="urn:schemas-microsoft-com:vml"
-bxmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -654,7 +654,7 @@ href="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	mso-font-charset:0;
 	mso-generic-font-family:roman;
 	mso-font-pitch:variable;
-	mso-font-signature:3 0 0 0 1 0;}
+	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
 @font-face
 	{font-family:Calibri;
 	panose-1:2 15 5 2 2 2 4 3 2 4;
@@ -798,7 +798,9 @@ transportation to the co-op which will repackage and distribute.<span
 style='mso-spacerun:yes'>  </span><span style='mso-spacerun:yes'> </span>After Beth
 chills the produce she gets ready to ship it to the co-op by associating the
 cases with a serialized shipping code (SSCC) and load the product onto the
-truck<o:p></o:p></p>
+truck.<span style='mso-spacerun:yes'>  </span>MS Farmer will be sending the
+produce to HomeGrown Co-Op.<span style='mso-spacerun:yes'>  </span>Contact
+information for HomeGrown Co-Op is below<o:p></o:p></p>
 
 <p class=MsoNormal>Our farmer has been a long-time member of the Produce
 Traceability Initiative (PTI) <a href="https://producetraceability.org/">https://producetraceability.org/</a>
@@ -832,20 +834,24 @@ Cucumber Case – 1000 lbs Bulk Pack |  
 Case GTIN | 10850020317117
 Commodity | Cucumber
 Current SSCC (Serialized shipping code number) | 085002031700000019
+  |  
+HomeGrown Co-Op | Information   for Farmer’s customer
+First Name | Bob
+Last Name | Green
+Street Address | 740 Forest St
+City | Kalamazoo
+State | MI
+Zip | 49007
+Phone | 123-999-1234
+Email | bobgreen@example.com
+Coordinates | 42.30, -85.59
+Company Prefix GS1US | 81005593
+Business Location GLN | 8100559300018
+Receiving Dock GLN | 8100559300025
 
 
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<b><span style='font-size:11.0pt;line-height:107%;font-family:"Calibri",sans-serif;
-mso-ascii-theme-font:minor-latin;mso-fareast-font-family:Calibri;mso-fareast-theme-font:
-minor-latin;mso-hansi-theme-font:minor-latin;mso-bidi-font-family:"Times New Roman";
-mso-bidi-theme-font:minor-bidi;mso-ansi-language:EN-US;mso-fareast-language:
-EN-US;mso-bidi-language:AR-SA'><br clear=all style='mso-special-character:line-break;
-page-break-before:always'>
-</span></b>
-
-<p class=MsoNormal><b><o:p>&nbsp;</o:p></b></p>
 
 <p class=MsoNormal>MS Farmer uses 2 identification labels on her product<span
 style='mso-spacerun:yes'>  </span>1) PTI Case Label for the product harvested
@@ -874,6 +880,14 @@ from the field 2) Shipping Label for the co-op.<span style='mso-spacerun:yes'> 
  </v:formulas>
  <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
  <o:lock v:ext="edit" aspectratio="t"/>
-</body>
 
-</html>
+***
+
+***
+![image](https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.png?raw=true)
+
+
+<img src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/PTI%20Farmer%20Barcode.png?raw=true" 
+     width="150"/>
+
+
