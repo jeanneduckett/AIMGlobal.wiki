@@ -14,12 +14,12 @@ href="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 <link rel=Edit-Time-Data
 href="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_editdata.mso">
 <!--[if !mso]>
-<style>
+
 v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 w\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
-</style>
+
 <![endif]--><!--[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
@@ -648,7 +648,6 @@ href="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
 <!--
  /* Font Definitions */
  @font-face
@@ -724,7 +723,6 @@ a:visited, span.MsoHyperlinkFollowed
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
@@ -921,37 +919,37 @@ number, serial number and expiration date <o:p></o:p></p>
 </v:shapetype><v:shape id="Picture_x0020_1" o:spid="_x0000_i1028" type="#_x0000_t75"
  alt="Text, letter&#10;&#10;Description automatically generated" style='width:381.6pt;
  height:190.2pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_image001.png"
+ <v:imagedata src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20-%20Input%20PTI%20Romaine%20Lettuce%20HomeGrown%20Co-Op.png?raw=true"
   o:title="Text, letter&#10;&#10;Description automatically generated"/>
 </v:shape><![endif]--><![if !vml]><img border=0 width=509 height=254
-src="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_image002.png"
+src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20-%20Input%20PTI%20Romaine%20Lettuce%20HomeGrown%20Co-Op.png?raw=true"
 alt="Text, letter&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_1"><![endif]></span><o:p></o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
-<p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
- id="Picture_x0020_4" o:spid="_x0000_i1027" type="#_x0000_t75" alt="Text, letter&#10;&#10;Description automatically generated"
- style='width:347.4pt;height:165pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_image003.png"
-  o:title="Text, letter&#10;&#10;Description automatically generated"/>
-</v:shape><![endif]--><![if !vml]><img border=0 width=463 height=220
-src="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_image004.png"
-alt="Text, letter&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_4"><![endif]></span><o:p></o:p></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
  id="Picture_x0020_5" o:spid="_x0000_i1026" type="#_x0000_t75" alt="Text, letter&#10;&#10;Description automatically generated"
  style='width:336pt;height:170.4pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_image005.png"
+ <v:imagedata src=["https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20-%20Input%20Case%20code%20label%206x6%20containers.png?raw=true](https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20-%20Input%20Case%20code%20label%206x6%20containers.png?raw=true)"
   o:title="Text, letter&#10;&#10;Description automatically generated"/>
 </v:shape><![endif]--><![if !vml]><img border=0 width=448 height=227
-src="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_image006.png"
+src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20-%20Input%20Case%20code%20label%206x6%20containers.png?raw=true"
 alt="Text, letter&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_5"><![endif]></span><o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_4" o:spid="_x0000_i1027" type="#_x0000_t75" alt="Text, letter&#10;&#10;Description automatically generated"
+ style='width:347.4pt;height:165pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20-%20Input%20PTI%20Tomatoes%20HomeGrown%20Co-Op.png?raw=true"
+  o:title="Text, letter&#10;&#10;Description automatically generated"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=463 height=220
+src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20-%20Input%20PTI%20Tomatoes%20HomeGrown%20Co-Op.png?raw=true"
+alt="Text, letter&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_4"><![endif]></span><o:p></o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+
+<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
@@ -962,16 +960,24 @@ labels from Good Processing<o:p></o:p></span></b></p>
 
 <p class=MsoNormal><b><span style='font-size:14.0pt;line-height:107%'>Item Level
 Label <o:p></o:p></span></b></p>
+<p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
+ id="Picture_x0020_5" o:spid="_x0000_i1026" type="#_x0000_t75" alt="Text, letter&#10;&#10;Description automatically generated"
+ style='width:336pt;height:170.4pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src=["https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20Indvidual%20Salad%20label%20-%20optional.png?raw=true](https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20Indvidual%20Salad%20label%20-%20optional.png?raw=true)"
+  o:title="Text, letter&#10;&#10;Description automatically generated"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=448 height=227
+src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20Indvidual%20Salad%20label%20-%20optional.png?raw=true"
+alt="Text, letter&#10;&#10;Description automatically generated" v:shapes="Picture_x0020_5"><![endif]></span><o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape
  id="Picture_x0020_6" o:spid="_x0000_i1025" type="#_x0000_t75" alt="Graphical user interface, text&#10;&#10;Description automatically generated"
  style='width:468pt;height:203.4pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_image007.png"
+ <v:imagedata src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20Good%20Processing%20Romaine%20Tomato%20Salad.png"
   o:title="Graphical user interface, text&#10;&#10;Description automatically generated"/>
 </v:shape><![endif]--><![if !vml]><img border=0 width=624 height=271
-src="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_image008.png"
+src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%202%20Good%20Processing%20Romaine%20Tomato%20Salad.png"
 alt="Graphical user interface, text&#10;&#10;Description automatically generated"
 v:shapes="Picture_x0020_6"><![endif]></span><o:p></o:p></p>
 
