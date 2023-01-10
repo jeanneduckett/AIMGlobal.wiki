@@ -1,7 +1,7 @@
 1. Hackathon Challenges - Utilize Standards and technology to enable supply chains to improve their versatility and resilience.  Read the back story and look at tips to make your project standout
 
 * [Challenge 1 - App for farmers to meet FSMA 204 Farm CTE&KDE](https://github.com/jeanneduckett/AIMGlobal/wiki/Challenge-1---App-for-farmers-to-meet-FSMA-204-Farm-CTE&KDE)
-* [Challenge 2 - FSMA 204 Salad Kit Processing to Packing ](https://github.com/jeanneduckett/AIMGlobal/wiki/App-for-Processors-to-Create-a-Simple-Salad-and-capture-the-FSMA-204-Events)
+* [Challenge 2 - FSMA 204 Salad Kit Processing to Packing ](https://github.com/jeanneduckett/AIMGlobal/wiki/Challenge-2---App-for-Processors-to-Create-a-Simple-Salad-and-capture-the-FSMA-204-Events)
 * [Challenge 3 - DSCA Single Purchase Order without aggregation](https://github.com/jeanneduckett/AIMGlobal/wiki/DSCA-Single-Purchase-Order-without-Aggregation)
 * Challenge 4 - DSCSA Warehouse Aggregation from each to pallet
 
