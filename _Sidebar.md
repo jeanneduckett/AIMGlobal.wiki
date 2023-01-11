@@ -39,6 +39,7 @@
 * [Oliot Project Tutorial](http://14.63.168.75:8080/epcis/)
 * [Open Ag Alliance Trellis](https://github.com/OADA/oada-docs)
 * [FlureeDB Free Blockchain Database](http://flur.ee/)
+* [GS! Application Identifiers](https://www.gs1.org/standards/barcodes/application-identifiers)
 
 5.  Documentation for Commercial Systems that Use EPCIS
 
