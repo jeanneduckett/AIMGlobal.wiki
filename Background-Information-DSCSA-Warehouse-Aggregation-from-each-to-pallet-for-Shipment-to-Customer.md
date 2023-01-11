@@ -14,7 +14,6 @@ href="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 <link rel=Edit-Time-Data
 href="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_editdata.mso">
 <!--[if !mso]>
-<style>
 v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 w\:* {behavior:url(#default#VML);}
@@ -645,7 +644,7 @@ href="file:///C:/Users/jeann/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -721,7 +720,7 @@ a:visited, span.MsoHyperlinkFollowed
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 <style>
  /* Style Definitions */
