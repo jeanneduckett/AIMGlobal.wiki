@@ -15,7 +15,7 @@
 
 Supply chains are the backbone of commerce, critical to delivering the right products to the right place at the right time. Globalized supply chain models are focused on cost savings, efficiency, and speed, but the Covid-19 pandemic and recent natural disasters have shown the fragility of this existing paradigm. In times of crisis, supply chains are challenged by rapidly changing demands with little room for flexibility, which has translated to ongoing bottlenecks and delays. 
 
-In addition, companies increasingly prioritize traceability in their operations because of the growing demand for product transparency and evolving regulatory requirements. Food traceability isn’t just about knowing where your product is; it also entails knowing your supply chain and encouraging interoperability across a company IT system.
+In addition, companies increasingly prioritize traceability in their operations because of the growing demand for product transparency and evolving regulatory requirements. Food traceability isn’t just about knowing where your product is, it also entails knowing your supply chain and encouraging interoperability across a company IT system.
 
 So, what can a traceability system do for business? Traceability systems are one way to ensure that companies meet regulatory compliance, minimizes 
  contamination, reduce waste, conserve natural resources and enhances supply chain interoperability through standards. 
