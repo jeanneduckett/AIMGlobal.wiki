@@ -837,9 +837,9 @@ Zip | 49007
 Phone | 123-999-1234
 Email | bobgreen@example.com
 Coordinates | 42.30, -85.59
-Company Prefix GS1US | 081005593
-Business Location GLN | 0810055930012
-Dock GLN | 0810055930026
+Company Prefix GS1US | 0850020317
+Business Location GLN | 0850020317912
+Dock GLN | 0850020317929
   |  
 
 
