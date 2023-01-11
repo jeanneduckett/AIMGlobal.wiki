@@ -49,7 +49,7 @@
 6.  Regs, Standards, Guidance
 
 * [GS1 Standards](https://github.com/jeanneduckett/AIMGlobal/wiki/GS1-Standards)
-* [Overview on GS1.org](https://www.gs1.org/standards#identify)
+* [Overview of GS1.org](https://www.gs1.org/standards#identify)
 * [GS1 ID Keys](https://www.gs1.org/standards/id-keys)
 * [GS1 Barcodes](https://www.gs1.org/standards/barcodes)
 * [GS1 EPC/EFID](https://www.gs1.org/standards/epc-rfid)
