@@ -5,12 +5,12 @@ In this challenge a pharmaceutical distribution company, Real Rx Distributors wi
 
 Events
 
-* Commission Cases
-* Commission SSCC
-* Ship product
+* Pack Example Drug and Miracle Drug on Pallet
+* Shipping Pallet
+* Receive Pallet 
+
 
 ***
-
 
 The Drug Supply Chain Security Act (DSCSA) sets out multiple phases of compliance that started Nov. 27, 2013 and finish rolling out Nov. 27, 2023. This includes: Electronic product tracing with Transaction Information, Transaction History and Transaction Statements. Knowing the DSCSA requirement for manufacturers is now more important than ever.
 
