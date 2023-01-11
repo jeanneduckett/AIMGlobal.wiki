@@ -788,7 +788,7 @@ Aggregation<o:p></o:p></p>
 WI.<span style='mso-spacerun:yes'>  </span>They are filling a purchase order PO
 1234566 from Real RX Distributors.<span style='mso-spacerun:yes'>  </span>CloudPharma
 adheres to the Drug Supply Chain Security Act (DSCSA) and will commission the
-cases with the lot code, expr date and serial number.<span
+cases with the gtin, lot code, expr date and serial number.<span
 style='mso-spacerun:yes'>   </span>The PO has 1 line item – 50 cases of Example
 Drug.<span style='mso-spacerun:yes'>  </span><o:p></o:p></p>
 
