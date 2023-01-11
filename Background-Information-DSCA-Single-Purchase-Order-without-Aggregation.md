@@ -874,10 +874,10 @@ then creates a pallet SSCC label.<span style='mso-spacerun:yes'>  </span><o:p><
 </v:shapetype><v:shape id="Picture_x0020_1" o:spid="_x0000_i1026" type="#_x0000_t75"
  alt="Text&#10;&#10;Description automatically generated with medium confidence"
  style='width:372.6pt;height:353.4pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%203%20-%20DSCSA%20Secondary%20Packaging%20237%20x%20237%20.png?raw=true"
+ <v:imagedata src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%203%20-%20DSCSA%20Secondary%20Packaging%20Example%20Drug.png?raw=true"
   o:title="Text&#10;&#10;Description automatically generated with medium confidence"/>
 </v:shape><![endif]--><![if !vml]><img border=0 width=497 height=471
-src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%203%20-%20DSCSA%20Secondary%20Packaging%20237%20x%20237%20.png?raw=true"
+src="https://github.com/jeanneduckett/AIMGlobal/blob/main/images/Challenge%203%20-%20DSCSA%20Secondary%20Packaging%20Example%20Drug.png?raw=true"
 alt="Text&#10;&#10;Description automatically generated with medium confidence"
 v:shapes="Picture_x0020_1"><![endif]></span><o:p></o:p></p>
 
