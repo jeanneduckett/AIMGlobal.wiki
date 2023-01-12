@@ -795,7 +795,7 @@ Drug.<span style='mso-spacerun:yes'>  </span><o:p></o:p></p>
 <p class=MsoNormal>Our manufacturer is at 123 Aerie Way, Lofton, WI 01234.<span
 style='mso-spacerun:yes'>  </span>Our manufacturer is a member of the GS1 US
 and uses their company prefix to assign globally unique numbers to their
-products and business locations.<span style='mso-spacerun:yes'>  </span>For
+products and business locations.<span style='mso-spacerun:yes'>  </span>Download
 more information - <a
 href="https://www.gs1us.org/documents?Command=Core_Download&amp;EntryId=1470">https://www.gs1us.org/documents?Command=Core_Download&amp;EntryId=1470</a><o:p></o:p></p>
 
