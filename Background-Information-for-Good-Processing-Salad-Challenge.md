@@ -795,7 +795,7 @@ require them to be traced as well.<span style='mso-spacerun:yes'>  </span><o:p>
 
 <p class=MsoNormal>Our processor is located at 600 Benjamin Dr, Springfield Ohio,
 and processes 1 thousand salads per day.<span style='mso-spacerun:yes'> 
-</span>The salad is simple and contains 2 ingredients: 1) Romaine lettuce and
+</span>The salad is simple and contains 2 ingredients and a container: 1) Romaine lettuce and
 2) Tomatoes with 3) 6'' x 6'' Compostable Hinged Containers - 500 ct.<span
 style='mso-spacerun:yes'>  </span>They will receive 20 cases of bulk pack
 romaine lettuce, 10 cases of tomatoes and 2 cases of containers to process the
