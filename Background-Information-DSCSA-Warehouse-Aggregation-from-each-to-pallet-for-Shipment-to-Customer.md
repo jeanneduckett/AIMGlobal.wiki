@@ -793,7 +793,7 @@ style='mso-spacerun:yes'>  </span>Miracle Drug is stored at <o:p></o:p></p>
 style='mso-spacerun:yes'>  </span>Our distributor is a member of the GS1 US and
 uses their company prefix to assign globally unique numbers to their business
 locations, they inventory the products they distribute under the manufacturer
-GTIN.<span style='mso-spacerun:yes'>  </span>For more information - <a
+GTIN.<span style='mso-spacerun:yes'>  </span>Download more information - <a
 href="https://www.gs1us.org/documents?Command=Core_Download&amp;EntryId=1470">https://www.gs1us.org/documents?Command=Core_Download&amp;EntryId=1470</a><o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
