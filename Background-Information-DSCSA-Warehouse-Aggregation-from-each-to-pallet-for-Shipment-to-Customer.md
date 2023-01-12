@@ -783,7 +783,7 @@ to pallet<o:p></o:p></p>
 <p class=MsoNormal>Real Rx Distributors, Inc is a pharmaceutical distributor pharmaceutical
 in Kalamazoo, MI.<span style='mso-spacerun:yes'>  </span>They are filling a purchase
 order PO 8451 from Stay Well Hospital.<span style='mso-spacerun:yes'>  </span>Stay
-Well Hospital adheres to the Drug Supply Chain Security Act (DSCSA) and will pack
+Real Rx Distributors adheres to the Drug Supply Chain Security Act (DSCSA) and will pack
 the cases with the lot code, expr date and serial number.<span
 style='mso-spacerun:yes'>   </span>The PO has 2 line items– 10 cases of Example
 Drug and 10 cases of Miracle Drug<span style='mso-spacerun:yes'>  </span>.<span
@@ -859,7 +859,7 @@ Dock GLN | 0810055930026
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal>RealRX created s serialized shipping container code (SSCC)
+<p class=MsoNormal>RealRX created a serialized shipping container code (SSCC)
 for the pallet and then packs the cases onto the pallet to ship to Feel Good
 Hospital in California.<span style='mso-spacerun:yes'>  </span><o:p></o:p></p>
 
