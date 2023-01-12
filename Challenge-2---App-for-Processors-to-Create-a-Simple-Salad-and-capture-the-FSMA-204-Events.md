@@ -28,7 +28,7 @@ the traceability lot code source reference
 * Reference document type and reference document number
 
 For RACs (other than a food obtained from a fishing vessel) that were not initially packed prior to your transformation of
-the food, you must maintain records containing the information specified in § 1.1330(a) or (c).
+the food, you must maintain records containing the information specified in § 1.1330(a) or (c). [Link](https://www.federalregister.gov/documents/2020/09/23/2020-20100/requirements-for-additional-traceability-records-for-certain-foods)
 
 ***
 
