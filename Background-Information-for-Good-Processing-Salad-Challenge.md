@@ -800,7 +800,7 @@ and processes 1 thousand salads per day.<span style='mso-spacerun:yes'> 
 style='mso-spacerun:yes'>  </span>They will receive 20 cases of bulk pack
 romaine lettuce, 10 cases of tomatoes and 2 cases of containers to process the
 1,000 salads packaged into 4 cases of 25 salads each.<span
-style='mso-spacerun:yes'>  </span>This receive will be from the primary global
+style='mso-spacerun:yes'>  </span>This receive event will be from the primary global
 location number (GLN) for the business to the processing facility.<span
 style='mso-spacerun:yes'>  </span>Since this is a transformation event, the
 Good Processing will have to establish a traceability lot code and the lot code
