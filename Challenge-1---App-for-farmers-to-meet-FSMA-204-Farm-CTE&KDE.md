@@ -4,7 +4,7 @@ In this challenge the farmer harvests and cools the produce before sending to th
 2) Chill produce
 3) Ship the produce 
 
-** Harvesting KDEs** (Raw agricultural commodities (RACs) not obtained from a fishing vessel)
+** Harvesting KDEs** (Key Data Elements) (Raw agricultural commodities (RACs) not obtained from a fishing vessel)
 * Location description for the immediate subsequent recipient (other than a transporter) of the food
 * Commodity and, if applicable, variety of the food
 * Quantity and unit of measure of the food
