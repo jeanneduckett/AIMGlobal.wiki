@@ -1,4 +1,4 @@
-In this challenge a pharmaceutical company, CloudPharma will create a single purchase order without aggregation. They are going to ship 100 cases of Example Drug to Real RX Distributors.  The solution will create three events. Each solution should have an rfid tag or label that is created at one step and capture at another. Sensor data should be automatically captured during one of the events. Read the backstory [here.](https://github.com/jeanneduckett/AIMGlobal/wiki/Background-Information-DSCA-Single-Purchase-Order-without-Aggregation)
+In this challenge a pharmaceutical company, CloudPharma will create a single purchase order without aggregation. They are going to ship 100 cases of Example Drug to Real RX Distributors.  The solution will create three events. Each solution should have an RFID tag or label that is created at one step and capture at another. Sensor data should be automatically captured during one of the events. Read the backstory [here.](https://github.com/jeanneduckett/AIMGlobal/wiki/Background-Information-DSCA-Single-Purchase-Order-without-Aggregation)
 
 
 ***
